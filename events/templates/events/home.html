@@ -1,0 +1,54 @@
+{% extends 'events/base.html' %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<div class="hero-section">
+    <h1>College Sports Event Management System</h1>
+    <p>Participate • Compete • Win</p>
+
+    <div class="hero-buttons">
+        <a href="{% url 'events' %}" class="btn btn-primary">View Events</a>
+        <a href="{% url 'login' %}" class="btn btn-outline">Student Login</a>
+    </div>
+</div>
+
+<!-- FEATURES SECTION -->
+<section class="features">
+    <div class="feature-card">
+        <h3>🏅 Easy Registration</h3>
+        <p>Students can easily register for sports events.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>📅 Upcoming Events</h3>
+        <p>View all upcoming sports competitions.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>👨‍🎓 Student Login</h3>
+        <p>Students can login and participate.</p>
+    </div>
+</section>
+
+<!-- UPCOMING EVENTS -->
+<section class="upcoming-events">
+    <h2>Upcoming Sports Events</h2>
+
+    <div class="event-card">
+        <h4>⚽ Football Tournament</h4>
+        <p>Date: 12 Feb 2026</p>
+    </div>
+
+    <div class="event-card">
+        <h4>🏏 Cricket League</h4>
+        <p>Date: 20 Feb 2026</p>
+    </div>
+
+    <div class="event-card">
+        <h4>🏸 Badminton Championship</h4>
+        <p>Date: 28 Feb 2026</p>
+    </div>
+</section>
+
+{% endblock %}

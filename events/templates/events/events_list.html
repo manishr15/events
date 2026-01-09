@@ -1,0 +1,23 @@
+{% extends 'events/base.html' %}
+
+{% block content %}
+<h2>All Sports Events</h2>
+
+{% if events %}
+    <ul>
+        {% for event in events %}
+        <li>
+            <h3>{{ event.name }}</h3>
+            <p><strong>Sport:</strong> {{ event.sport_type }}</p>
+            <p><strong>Date:</strong> {{ event.date }}</p>
+            <p><strong>Venue:</strong> {{ event.venue }}</p>
+            <p>{{ event.description }}</p>
+            <hr>
+        </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No events available.</p>
+{% endif %}
+
+{% endblock %}
